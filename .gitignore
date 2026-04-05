@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Build and cache
+dist/
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# SQLite (local dev database — recreated on run)
+*.db
+*.db-journal
+
+# Logs and debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS and editors
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+
+# Vercel
+.vercel
+
+# Coverage
+coverage/
