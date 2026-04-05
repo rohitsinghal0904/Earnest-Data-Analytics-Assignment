@@ -86,30 +86,30 @@ cd web && npm run build && npm start
 - Access + refresh tokens  
 - Task CRUD with status and filtering on the dashboard  
 
-## Push this project to GitHub
+## GitHub repository
 
-1. **Use one Git repo for the whole assignment**  
-   This folder is the project root. If `web/` still has its own `.git` from `create-next-app`, remove the nested repo so only the parent is versioned:
+- **Owner:** [rohitsinghal0904](https://github.com/rohitsinghal0904)  
+- **Repository title:** Earnest Data Analytics Assignment  
+- **Remote URL (slug has no spaces):** [https://github.com/rohitsinghal0904/earnest-data-analytics-assignment](https://github.com/rohitsinghal0904/earnest-data-analytics-assignment)
+
+GitHub does not allow spaces in repository URLs; the slug `earnest-data-analytics-assignment` matches the title above.
+
+### Create the repo and push
+
+1. On GitHub: **New repository** → name it **Earnest Data Analytics Assignment** (GitHub will set the URL slug to `earnest-data-analytics-assignment`) → leave “Add a README” **unchecked** → Create.
+2. From this project root (remote may already be set):
 
    ```bash
-   # From the project root (parent of backend/ and web/)
-   Remove-Item -Recurse -Force web\.git   # PowerShell
-   # or: rm -rf web/.git                  # macOS / Linux / Git Bash
-   ```
-
-2. **Initialize and push**
-
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit: task tracker for Earnest Data Analytics"
+   git remote add origin https://github.com/rohitsinghal0904/earnest-data-analytics-assignment.git
    git branch -M main
-   git remote add origin https://github.com/<your-org-or-username>/<repo-name>.git
    git push -u origin main
    ```
 
-3. **Secrets**  
-   Do not commit `.env`, `.env.local`, or `*.db`. They are listed in `.gitignore`. Use `.env.example` / `.env.local.example` as templates.
+   If `origin` already exists, use: `git remote set-url origin https://github.com/rohitsinghal0904/earnest-data-analytics-assignment.git`
+
+### Secrets
+
+Do not commit `.env`, `.env.local`, or `*.db`. They are listed in `.gitignore`. Use `.env.example` / `.env.local.example` as templates.
 
 ---
 
