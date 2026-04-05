@@ -90,22 +90,26 @@ cd web && npm run build && npm start
 
 - **Owner:** [rohitsinghal0904](https://github.com/rohitsinghal0904)  
 - **Repository title:** Earnest Data Analytics Assignment  
-- **Remote URL (slug has no spaces):** [https://github.com/rohitsinghal0904/earnest-data-analytics-assignment](https://github.com/rohitsinghal0904/earnest-data-analytics-assignment)
+- **Repository:** [rohitsinghal0904/Earnest-Data-Analytics-Assignment](https://github.com/rohitsinghal0904/Earnest-Data-Analytics-Assignment)
 
-GitHub does not allow spaces in repository URLs; the slug `earnest-data-analytics-assignment` matches the title above.
+GitHub shows the repo name with hyphens; the clone URL uses the same casing as on GitHub.
 
-### Create the repo and push
+### Push to this repo
 
-1. On GitHub: **New repository** → name it **Earnest Data Analytics Assignment** (GitHub will set the URL slug to `earnest-data-analytics-assignment`) → leave “Add a README” **unchecked** → Create.
-2. From this project root (remote may already be set):
+From this project root:
 
-   ```bash
-   git remote add origin https://github.com/rohitsinghal0904/earnest-data-analytics-assignment.git
-   git branch -M main
-   git push -u origin main
-   ```
+```bash
+git remote add origin https://github.com/rohitsinghal0904/Earnest-Data-Analytics-Assignment.git
+git branch -M main
+git push -u origin main
+```
 
-   If `origin` already exists, use: `git remote set-url origin https://github.com/rohitsinghal0904/earnest-data-analytics-assignment.git`
+If `origin` already exists:
+
+```bash
+git remote set-url origin https://github.com/rohitsinghal0904/Earnest-Data-Analytics-Assignment.git
+git push -u origin main
+```
 
 ### Secrets
 
